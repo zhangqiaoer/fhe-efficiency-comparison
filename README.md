@@ -775,4 +775,4 @@ Contributions to this project are welcome! If you have any suggestions for impro
 
 This project is licensed under the GNU General Public License v3.0.
 
-For more details, see the [LICENSE](../LICENSE) file.
+For more details, see the [LICENSE](LICENSE) file.
