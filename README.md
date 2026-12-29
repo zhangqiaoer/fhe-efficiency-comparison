@@ -64,6 +64,12 @@ You can install all required packages using the following command:
 pip install -r requirements.txt
 ```
 
+### Linux and repository contents
+
+Create a clean virtual environment and install the pinned packages from `requirements.txt`. Check that the selected Linux distribution, CPU architecture and Python version have a compatible TenSEAL build. The Windows wheel from the original working directory is platform-specific and is excluded from version control.
+
+This repository tracks scripts, documentation, dependency pins and the GPL license. Original images, annotations, generated ciphertext, SQLite databases and keys stay outside Git. Reproduction requires authorized input data. The results below are retained from the original experiment and have not been rerun on this server.
+
 ## Usage
 
 In this project, different Python scripts provide various command-line options, allowing users to customize their run according to their needs. Below are detailed explanations of the option parameters for each script:
